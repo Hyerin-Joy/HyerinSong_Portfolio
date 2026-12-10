@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>송혜린 | Performance Marketer Intern</title>
+<meta name="description" content="Question it. Prove it. 말을 숫자로 바꾸는 사람, 송혜린의 퍼포먼스 마케터 인턴 포트폴리오입니다.">
+<meta property="og:title" content="송혜린 | Performance Marketer Intern">
+<meta property="og:description" content="Question it. Prove it. 말을 숫자로 바꾸는 사람, 송혜린입니다.">
+<meta property="og:image" content="img/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --ink:#060B18;--navy:#0B1B3A;--navy-2:#16305E;--blue:#2F5FB3;--blue-2:#4C7DD6;--sky:#A9C4EC;
+  --text:#111827;--muted:#5E6B80;--line:#E4E8EF;--soft:#F4F6FA;--r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+h1,h2,h3,h4,h5,.title,.c-title,.core p,.cap,.mc p,.jc p,.pm p,.c-one,.desc,.lead,figcaption,.kpi span,.ch-stats span{text-wrap:balance}
+p,li{text-wrap:pretty}
+.tip{font-size:12.5px;color:var(--blue);font-weight:600;margin-top:10px}
+#c3 .tip{color:var(--sky)}
+body{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--text);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:80;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,4vw,48px);color:#fff;transition:background .35s,color .35s,box-shadow .35s}
+nav.light{background:rgba(255,255,255,.94);color:var(--navy);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(10px)}
+nav.dark{background:rgba(6,11,24,.7);color:#fff;box-shadow:none;backdrop-filter:blur(10px)}
+nav .logo{font-weight:800;letter-spacing:.04em;font-size:15px}
+nav ul{display:flex;gap:26px;list-style:none;font-size:14px;font-weight:500}
+nav ul a{opacity:.78;transition:opacity .2s}nav ul a:hover{opacity:1}
+@media(max-width:820px){nav ul{display:none}}
+.progress{position:fixed;left:0;top:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--sky));z-index:90;width:0}
+
+/* OPENING */
+#opening{position:relative;height:200vh}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;background:#fff}
+.dark-face{position:absolute;left:0;width:100%;height:100vh;
+  background:radial-gradient(120% 90% at -10% 110%,rgba(169,196,236,.55) 0%,rgba(47,95,179,.25) 28%,rgba(6,11,24,0) 55%),radial-gradient(80% 60% at 100% 0%,rgba(22,48,94,.6) 0%,rgba(6,11,24,0) 60%),var(--ink);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:0 24px}
+.door{position:absolute;left:0;width:100%;height:50vh;overflow:hidden;z-index:5;will-change:transform}
+.door.top{top:0}.door.bottom{bottom:0}
+.door.top .dark-face{top:0}.door.bottom .dark-face{top:-50vh}
+.seam{position:absolute;left:0;right:0;top:50vh;height:1px;z-index:6;background:linear-gradient(90deg,transparent,rgba(169,196,236,.95),transparent);opacity:0}
+.big-en{font-size:clamp(46px,9.4vw,136px);font-weight:800;letter-spacing:-.04em;line-height:1.02;background:linear-gradient(180deg,#C8DAF3 0%,#fff 60%,#E8EEF8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big-en span{display:block}
+.en-sub{margin-top:28px;font-size:clamp(12px,1.25vw,15px);letter-spacing:.32em;color:rgba(255,255,255,.62);font-weight:500}
+.cue{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;color:rgba(255,255,255,.55)}
+.cue i{display:block;width:1px;height:40px;margin:10px auto 0;background:rgba(255,255,255,.45);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.door.top .cue{display:none}
+.inside{position:absolute;inset:0;display:flex;align-items:center;z-index:1}
+.inside .wrap{width:100%;display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center}
+.inside .eyebrow{font-size:13px;font-weight:700;letter-spacing:.24em;color:var(--blue)}
+.inside h1{margin-top:16px;font-size:clamp(34px,5.4vw,66px);line-height:1.18;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+.inside h1 em{font-style:normal;color:var(--blue)}
+.inside .lead{margin-top:20px;font-size:clamp(15px,1.5vw,18px);color:var(--muted);max-width:600px}
+.kpis{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:720px}
+.kpi{border-top:2px solid var(--navy);padding-top:12px}
+.kpi b{display:block;font-size:clamp(24px,3vw,36px);font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.1}
+.kpi span{font-size:12.5px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+.portrait{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -30px rgba(11,27,58,.45)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.portrait figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;color:#fff;font-size:13px;font-weight:600;background:linear-gradient(transparent,rgba(6,11,24,.75))}
+@media(max-width:860px){.inside .wrap{grid-template-columns:1fr;gap:20px}.portrait{display:none}.kpis{grid-template-columns:repeat(2,1fr)}}
+
+/* COMMON */
+section.block{padding:130px 0}
+section.soft{background:var(--soft)}
+.label{font-size:12.5px;font-weight:800;letter-spacing:.24em;color:var(--blue)}
+.title{margin-top:12px;font-size:clamp(28px,3.6vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.28;color:var(--navy)}
+.desc{margin-top:14px;color:var(--muted);max-width:680px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* JD MATRIX */
+.jd{margin-top:48px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
+.jd table{width:100%;border-collapse:collapse;font-size:14px}
+.jd th,.jd td{padding:13px 12px;border-bottom:1px solid var(--line);text-align:center}
+.jd thead th{background:var(--navy);color:#fff;font-size:12px;letter-spacing:.06em;font-weight:700;cursor:pointer;transition:background .2s}
+.jd thead th:first-child,.jd thead th:nth-child(2){cursor:default}
+.jd thead th:hover:not(:first-child):not(:nth-child(2)){background:var(--blue)}
+.jd thead th small{display:block;font-weight:500;opacity:.7;letter-spacing:0;font-size:11px;margin-top:2px}
+.jd td.grp{font-size:11.5px;font-weight:800;color:var(--blue);letter-spacing:.06em;white-space:nowrap;text-align:left;padding-left:18px}
+.jd td.req{text-align:left;color:#26324A;font-weight:500}
+.jd tbody tr:last-child td{border-bottom:none}
+.jd tbody tr:hover{background:#F7F9FD}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--navy);transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.dot.half{background:transparent;border:2px solid var(--blue-2)}
+.jd.in .dot{transform:scale(1)}
+.jd-legend{margin-top:14px;font-size:12.5px;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+.jd-legend i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--navy);margin-right:6px;vertical-align:-1px}
+.jd-legend i.h{background:transparent;border:2px solid var(--blue-2)}
+@media(max-width:760px){.jd{overflow-x:auto}.jd table{min-width:720px}}
+
+/* COMPETENCY */
+.comp{padding:120px 0;border-top:1px solid var(--line)}
+#c2{background:var(--soft)}
+.c-head{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:end}
+.c-no{font-size:clamp(70px,10vw,130px);font-weight:800;line-height:.82;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px var(--navy-2);opacity:.9}
+.c-key{font-size:12.5px;font-weight:800;letter-spacing:.24em;color:var(--blue)}
+.c-title{margin-top:8px;font-size:clamp(28px,3.4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.25;color:var(--navy)}
+.c-one{margin-top:10px;color:var(--muted);font-size:16px}
+.jdchips{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.jdchips b{font-size:11.5px;letter-spacing:.16em;color:var(--navy);margin-right:4px}
+.chip{font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid #CFD9EA;color:var(--navy-2)}
+.comp:nth-of-type(even) .chip{background:#fff}
+.case{margin-top:52px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.case.rev .case-vis{order:-1}
+.case h3{font-size:22px;color:var(--navy);line-height:1.4;font-weight:800;letter-spacing:-.02em}
+.case .meta{margin-top:6px;font-size:13px;color:var(--muted)}
+.case p,.case li{font-size:15px;color:#2B3647}
+.case .txt p{margin-top:14px}
+.case ul{margin-top:12px;padding-left:18px}
+.case li+li{margin-top:5px}
+.pm{margin-top:22px;padding:18px 20px;border-radius:14px;color:#fff;background:radial-gradient(120% 160% at 0% 100%,rgba(169,196,236,.35) 0%,rgba(47,95,179,.15) 35%,rgba(11,27,58,0) 65%),var(--navy)}
+.pm b{display:block;font-size:11.5px;letter-spacing:.18em;color:var(--sky);margin-bottom:4px}
+.pm p{color:rgba(255,255,255,.9)!important;font-size:14.5px!important;margin:0!important}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.panel + .panel{margin-top:14px}
+.panel h5{font-size:12px;letter-spacing:.14em;color:var(--blue);font-weight:800;margin-bottom:14px}
+.ph{width:100%;height:100%;object-fit:cover}
+.photo{border-radius:var(--r);overflow:hidden;position:relative}
+.photo figcaption{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:600;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.photo:after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(6,11,24,.5));pointer-events:none}
+.ph2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.ph2 .photo{height:180px}
+.mini{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.mc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.mc .th{height:150px;overflow:hidden}
+.mc .bd{padding:18px 18px 20px}
+.mc .k{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--blue)}
+.mc h4{margin-top:6px;font-size:16px;color:var(--navy);line-height:1.4}
+.mc .when{font-size:12px;color:var(--muted);margin-top:2px}
+.mc p{margin-top:8px;font-size:13.5px;color:#3A4558;line-height:1.6}
+.mc .to{margin-top:10px;font-size:12.5px;color:var(--blue);font-weight:600}
+@media(max-width:900px){.case{grid-template-columns:1fr;gap:26px}.case.rev .case-vis{order:0}.mini{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.mini{grid-template-columns:1fr}.c-head{grid-template-columns:1fr;gap:4px}}
+
+/* CHART PRIMITIVES */
+.bars .b{display:grid;grid-template-columns:110px 1fr 70px;gap:12px;align-items:center;font-size:13px;color:#33405A}
+.bars .b + .b{margin-top:10px}
+.bars .track{height:16px;background:var(--soft);border-radius:999px;overflow:hidden}
+.bars .fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--navy-2),var(--blue-2));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bars .fill.g{background:#C5CEDC}
+.bars .v{font-weight:800;color:var(--navy);text-align:right}
+.big-num{font-size:44px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1}
+.big-num small{font-size:16px;font-weight:700;margin-left:2px}
+.cap{font-size:12.5px;color:var(--muted);margin-top:4px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.flow .s{flex:1 1 0;min-width:96px;padding:12px;border-radius:12px;background:var(--soft);font-size:12.5px;line-height:1.45;color:#2B3647;position:relative;opacity:0;transform:translateY(10px);transition:.6s}
+.flow .s b{display:block;font-size:11px;color:var(--blue);letter-spacing:.1em}
+.in .flow .s{opacity:1;transform:none}
+.flow .s.x{background:#FBECEC;color:#A35656;text-decoration:line-through;text-decoration-thickness:1.5px}
+.flow .s.ai{background:var(--navy);color:#fff}.flow .s.ai b{color:var(--sky)}
+.flow-l{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--muted);margin:14px 0 8px}
+.slopes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.slope{background:var(--soft);border-radius:12px;padding:12px 12px 8px}
+.slope .n{font-size:12px;font-weight:700;color:#33405A}
+.slope svg{width:100%;height:auto;display:block}
+.slope .ln{fill:none;stroke:var(--blue);stroke-width:3;stroke-linecap:round}
+.slope .ar{fill:url(#gArea);opacity:0;transition:opacity 1s .9s}
+.in .slope .ar{opacity:1}
+.slope text{font-size:11px;fill:#5E6B80;font-family:inherit}
+.slope text.v{font-size:13px;font-weight:800;fill:var(--navy)}
+.slope text.up{font-size:11px;font-weight:800;fill:var(--blue)}
+.funnel .f{height:38px;margin:0 auto 6px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.in .funnel .f{transform:scaleX(1)}
+.funnel .f:nth-child(1){width:100%;background:#9FB4D6}.funnel .f:nth-child(2){width:72%;background:var(--blue-2);transition-delay:.2s}.funnel .f:nth-child(3){width:44%;background:var(--navy);transition-delay:.4s}
+.gauge text{font-family:inherit}
+.journey-line{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;position:relative;margin-top:6px}
+.journey-line:before{content:"";position:absolute;left:8%;right:8%;top:17px;height:2px;background:linear-gradient(90deg,var(--navy),var(--blue-2));transform:scaleX(0);transform-origin:left;transition:transform 1.4s ease}
+.in .journey-line:before{transform:scaleX(1)}
+.jstep{text-align:center;position:relative}
+.jstep i{display:block;width:34px;height:34px;margin:0 auto;border-radius:50%;background:#fff;border:2px solid var(--navy);font-style:normal;font-size:12px;font-weight:800;line-height:30px;color:var(--navy)}
+.jstep b{display:block;margin-top:8px;font-size:12.5px;color:var(--navy)}
+.jstep span{display:block;font-size:11px;color:var(--muted);line-height:1.4;margin-top:2px}
+@media(max-width:600px){.journey-line{grid-template-columns:repeat(3,1fr);row-gap:16px}.journey-line:before{display:none}.bars .b{grid-template-columns:86px 1fr 54px}}
+
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.strip .photo{aspect-ratio:16/9}
+.strip figcaption{font-size:11px}
+@media(max-width:700px){.strip{grid-template-columns:1fr 1fr}}
+
+/* CORE 4 */
+.core-grid{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.core{position:relative;display:flex;flex-direction:column;padding:28px 24px 24px;border-radius:20px;background:var(--soft);border:1px solid var(--line);min-height:260px;transition:transform .3s,background .3s,color .3s;overflow:hidden}
+.core:hover{transform:translateY(-6px);background:var(--navy);color:#fff}
+.core .cn{font-size:12px;font-weight:800;color:var(--blue);letter-spacing:.2em}
+.core b{margin-top:auto;font-size:clamp(26px,2.6vw,36px);font-weight:800;letter-spacing:-.03em;color:var(--navy);transition:color .3s}
+.core em{font-style:normal;font-size:13px;font-weight:700;color:var(--blue)}
+.core p{margin-top:10px;font-size:14px;color:var(--muted);transition:color .3s}
+.core .proof{margin-top:14px;font-size:12.5px;font-weight:700;color:var(--navy-2);padding-top:12px;border-top:1px solid #D9E1EE;transition:.3s}
+.core:hover b,.core:hover .proof{color:#fff}.core:hover p{color:rgba(255,255,255,.75)}.core:hover em{color:var(--sky)}
+@media(max-width:900px){.core-grid{grid-template-columns:1fr 1fr}.core{min-height:210px}}
+@media(max-width:600px){.core{padding:22px 16px 18px}.core b{font-size:clamp(17px,5.4vw,24px);letter-spacing:-.04em}}
+.c-title.kw{font-size:clamp(44px,6vw,80px);line-height:1;letter-spacing:-.04em}
+/* CHALLENGE / GLOBE */
+#c3{position:relative;background:radial-gradient(110% 60% at 0% 0%,rgba(76,125,214,.18),transparent 60%),var(--ink);color:#fff}
+#c3 .intro{padding:120px 28px 30px}
+#c3 .c-no{-webkit-text-stroke-color:var(--sky)}
+#c3 .c-key{color:var(--sky)}#c3 .c-title{color:#fff}#c3 .c-one{color:rgba(255,255,255,.7)}
+#c3 .chip{background:transparent;border-color:rgba(169,196,236,.4);color:var(--sky)}#c3 .jdchips b{color:#fff}
+.ch-stats{margin-top:36px;display:grid;grid-template-columns:repeat(3,minmax(0,220px));gap:16px}
+.ch-stats div{border-top:2px solid var(--sky);padding-top:12px}
+.ch-stats b{font-size:clamp(30px,3.6vw,46px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.ch-stats span{display:block;font-size:13px;color:rgba(255,255,255,.65);margin-top:6px}
+.scroll-hint{margin-top:40px;font-size:13px;color:var(--sky);letter-spacing:.06em}
+@media(max-width:600px){.ch-stats{grid-template-columns:repeat(3,1fr)}}
+.jr-scroll{position:relative}
+.jr-stage{position:sticky;top:0;height:100vh;overflow:hidden}
+#globe{position:absolute;inset:0;width:100%;height:100%}
+#globe .sphere{fill:url(#ocean);stroke:rgba(169,196,236,.25);stroke-width:1}
+#globe .land{fill:#1C3766;stroke:#2A4C86;stroke-width:.5}
+#globe .grat{fill:none;stroke:rgba(169,196,236,.08);stroke-width:.6}
+#globe .route{fill:none;stroke:var(--sky);stroke-width:2.4;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(169,196,236,.8))}
+#globe .ghost{fill:none;stroke:rgba(169,196,236,.25);stroke-width:1.2;stroke-dasharray:3 5}
+#globe .pin{fill:#fff}
+#globe .pin.next{fill:var(--sky)}
+#globe .plane{fill:#fff;filter:drop-shadow(0 0 8px #fff)}
+#globe .plab{fill:#fff;font-size:12px;font-weight:700;font-family:inherit;paint-order:stroke;stroke:rgba(6,11,24,.8);stroke-width:3px}
+.halo{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 60% at 62% 50%,rgba(76,125,214,.18),transparent 70%)}
+.cards{position:absolute;left:clamp(20px,5vw,80px);top:50%;transform:translateY(-50%);width:min(460px,42vw);height:min(640px,82vh)}
+.jc{position:absolute;inset:0;background:rgba(255,255,255,.96);color:var(--text);border-radius:20px;overflow:hidden;opacity:0;transform:translateY(24px) scale(.97);transition:opacity .5s,transform .5s;pointer-events:none;display:flex;flex-direction:column;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.jc.on{opacity:1;transform:none;pointer-events:auto}
+.jc .pics{flex:1 1 auto;display:grid;gap:4px;min-height:0}
+.jc .pics.n1{grid-template-columns:1fr}
+.jc .pics.n2{grid-template-columns:1fr 1fr}
+.jc .pics.n2{grid-template-columns:1fr;grid-template-rows:3fr 2fr}
+.jc .pics.n3{grid-template-columns:1fr 1fr;grid-template-rows:3fr 2fr}
+.jc .pics.n3 img:first-child{grid-column:1/3}
+.jc .pics img{cursor:zoom-in}
+.jc .hint{font-size:11.5px;color:var(--blue);margin-top:10px;font-weight:600}
+.jc .pics img{width:100%;height:100%;object-fit:cover;min-height:0}
+.jc .bd{padding:20px 22px 22px}
+.jc .step{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--blue)}
+.jc h4{font-size:20px;color:var(--navy);margin-top:4px;line-height:1.35}
+.jc .pl{font-size:12.5px;color:var(--muted)}
+.jc p{font-size:14px;color:#33405A;margin-top:8px;line-height:1.6}
+.jc.next{background:linear-gradient(160deg,#fff 0%,#E8EFFA 100%)}
+.jc.next .pics{display:flex;align-items:center;justify-content:center;background:var(--navy);color:#fff;font-size:clamp(28px,3vw,40px);font-weight:800;letter-spacing:-.03em;text-align:center;line-height:1.1;padding:20px}
+.jr-steps{position:absolute;right:clamp(16px,3vw,40px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.jr-steps i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);transition:.3s}
+.jr-steps i.on{background:#fff;transform:scale(1.5)}
+.jr-fallback{display:none}
+@media(max-width:820px){
+  .cards{left:16px;right:16px;width:auto;top:auto;bottom:16px;transform:none;height:58vh}
+  .jc .pics{max-height:30vh}
+  .jc .bd{padding:14px 16px 16px}.jc p{font-size:13px}
+  .halo{background:radial-gradient(70% 40% at 50% 28%,rgba(76,125,214,.2),transparent 70%)}
+  .jr-steps{display:none}
+}
+
+/* TIMELINE GANTT */
+#timeline .gantt{margin-top:44px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 20px 16px;overflow-x:auto}
+#gantt{display:block;min-width:880px;width:100%;height:auto}
+#gantt text{font-family:inherit}
+#gantt .bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+#gantt.in .bar{transform:scaleX(1)}
+#gantt .pt{opacity:0;transition:opacity .6s}
+#gantt.in .pt{opacity:1}
+.g-note{font-size:12px;color:var(--muted);margin-top:10px}
+
+/* SKILLS */
+.sk-grid{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sk{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:#fff}
+.sk h4{font-size:12px;letter-spacing:.18em;color:var(--blue);margin-bottom:12px}
+.sk ul{list-style:none}
+.sk li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--soft);font-size:14.5px}
+.sk li:last-child{border-bottom:none}
+.sk li span:last-child{color:var(--muted);font-size:13px;text-align:right}
+@media(max-width:880px){.sk-grid{grid-template-columns:1fr}}
+
+/* CLOSING */
+#closing{position:relative;color:#fff;padding:150px 0 140px;overflow:hidden;background:radial-gradient(110% 90% at 0% 110%,rgba(169,196,236,.5) 0%,rgba(47,95,179,.22) 30%,rgba(6,11,24,0) 58%),var(--ink)}
+#closing .label{color:var(--sky)}
+#closing .big{margin-top:18px;font-size:clamp(36px,6vw,78px);font-weight:800;letter-spacing:-.035em;line-height:1.08;background:linear-gradient(180deg,#C8DAF3 0%,#fff 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#closing .body{margin-top:32px;max-width:700px;font-size:17px;color:rgba(255,255,255,.82)}
+#closing .body p+p{margin-top:14px}
+#closing .body strong{color:#fff}
+footer{padding:90px 0 60px;text-align:center}
+footer h2{font-size:28px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+footer p{margin-top:8px;color:var(--muted)}
+.btns{margin-top:28px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:999px;font-size:14.5px;font-weight:700;border:1.5px solid var(--navy);color:var(--navy);transition:transform .2s}
+.btn.primary{background:var(--navy);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.copy{margin-top:52px;font-size:12.5px;color:#9AA4B4}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(6,11,24,.92);display:none;align-items:center;justify-content:center;padding:4vh 4vw;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:86vh;object-fit:contain;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#lb p{position:absolute;bottom:3vh;left:0;right:0;text-align:center;color:rgba(255,255,255,.8);font-size:13px}
+#lb b{position:absolute;top:18px;right:24px;color:#fff;font-size:28px;font-weight:400;cursor:pointer}
+.ph,.zoom{cursor:zoom-in}
+@media (prefers-reduced-motion: reduce){.rv{opacity:1;transform:none;transition:none}.cue i{animation:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div id="lb" role="dialog" aria-label="사진 크게 보기"><b aria-label="닫기">×</b><img alt=""><p>아무 곳이나 누르거나 ESC를 누르면 닫힙니다</p></div>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="gArea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4C7DD6" stop-opacity=".28"/><stop offset="1" stop-color="#4C7DD6" stop-opacity="0"/></linearGradient>
+  </defs>
+</svg>
+
+<nav id="nav">
+  <a href="#opening" class="logo">SONG HYERIN</a>
+  <ul>
+    <li><a href="#core">Core 4</a></li>
+    <li><a href="#c1">Data</a></li>
+    <li><a href="#c2">Teamwork</a></li>
+    <li><a href="#c3">Challenge</a></li>
+    <li><a href="#c4">Creative</a></li>
+    <li><a href="#timeline">Timeline</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ================= OPENING ================= -->
+<section id="opening">
+  <div class="stage">
+    <div class="inside" id="inside">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">2027 PERFORMANCE MARKETER INTERN · 송혜린</div>
+          <h1>말을 <em>숫자</em>로<br>바꾸는 사람입니다.</h1>
+          <p class="lead">익숙한 방식에 먼저 질문하고, 새로운 방법을 직접 시도하고, 결과는 숫자로 증명해 왔습니다.</p>
+          <div class="kpis">
+            <div class="kpi"><b data-count="50" data-suf="%+">0</b><span>고객 응답 시간 단축</span></div>
+            <div class="kpi"><b data-count="17.3" data-dec="1" data-suf="%">0</b><span>시뮬레이션 점유율</span></div>
+            <div class="kpi"><b data-count="9" data-suf="개월">0</b><span>인턴 근무 (최대 연장)</span></div>
+            <div class="kpi"><b data-count="3" data-suf="개국">0</b><span>영어 발표 국가</span></div>
+          </div>
+        </div>
+        <figure class="portrait"><img src="img/profile.jpg" alt="송혜린 프로필 사진"><figcaption>송혜린 · Hyerin Song</figcaption></figure>
+      </div>
+    </div>
+    <div class="door top" id="doorTop"><div class="dark-face"><div class="big-en"><span>Question it.</span><span>Prove it.</span></div><div class="en-sub">SONG HYERIN · PERFORMANCE MARKETER</div></div></div>
+    <div class="door bottom" id="doorBottom"><div class="dark-face"><div class="big-en"><span>Question it.</span><span>Prove it.</span></div><div class="en-sub">SONG HYERIN · PERFORMANCE MARKETER</div><div class="cue">SCROLL TO OPEN<i></i></div></div></div>
+    <div class="seam" id="seam"></div>
+  </div>
+</section>
+
+<!-- ================= CORE 4 ================= -->
+<section class="block" id="core">
+  <div class="wrap">
+    <div class="rv">
+      <div class="label">CORE 4</div>
+      <h2 class="title">네 단어로 말하는 송혜린</h2>
+      <p class="desc">카드를 누르면 해당 역량의 경험으로 바로 이동합니다.</p>
+    </div>
+    <div class="core-grid">
+      <a class="core rv" href="#c1"><span class="cn">01</span><b>DATA</b><em>데이터 분석력</em><p>말로 하던 보고를 숫자로 바꿉니다</p><span class="proof">5만 건 · 점유율 2배</span></a>
+      <a class="core rv" href="#c2"><span class="cn">02</span><b>TEAMWORK</b><em>협동심</em><p>사람과 사람 사이의 과정을 잇습니다</p><span class="proof">응답 시간 50%+ ↓</span></a>
+      <a class="core rv" href="#c3"><span class="cn">03</span><b>CHALLENGE</b><em>도전</em><p>낯선 곳일수록 먼저 가 봅니다</p><span class="proof">4개 대륙 · 4,130m</span></a>
+      <a class="core rv" href="#c4"><span class="cn">04</span><b>CREATIVE</b><em>콘텐츠 기획력</em><p>직접 만들고, 상대의 언어로 전합니다</p><span class="proof">영상 · 기사 · 3개국 발표</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 DATA ================= -->
+<section class="comp" id="c1">
+  <div class="wrap">
+    <div class="c-head rv"><div class="c-no">01</div><div><div class="c-key">데이터 분석력</div><h2 class="c-title kw">DATA</h2></div></div>
+    <p class="tip rv">이 페이지의 사진은 누르면 크게 볼 수 있습니다.</p>
+    <p class="c-one rv">흩어진 데이터를 같은 기준으로 모으고, 누구나 읽을 수 있는 표·그래프·지도로 바꿉니다.</p>
+    <div class="jdchips rv"><b>JD</b><span class="chip">성과 데이터 분석·인사이트</span><span class="chip">데일리 리포트</span></div>
+
+    <div class="case rv">
+      <div class="txt">
+        <h3>"절반쯤 했어요"를 진행률 숫자로</h3>
+        <div class="meta">카카오모빌리티 공간정보기획팀 인턴 · 2024.08 – 2025.05</div>
+        <p>회차당 약 5만 건의 도로 정보를 여러 명이 검수했지만 진행 상황은 말로만 공유됐습니다. Excel로 작업자별 진행률 관리표를 만들고, 오류를 유형별로 분류했습니다. 제가 만든 절차 문서는 신규 인턴 교육 자료가 됐습니다.</p>
+        <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>매체·소재별 지표를 같은 기준으로 묶은 데일리 리포트로 성과가 새는 곳을 먼저 찾겠습니다.</p></div>
+      </div>
+      <div class="case-vis">
+        <div class="panel">
+          <h5>REPORTING FLOW</h5>
+          <div class="flow"><div class="s"><b>01</b>검수 목록 정리</div><div class="s"><b>02</b>VLOOKUP·IF 집계</div><div class="s"><b>03</b>피벗 시각화</div><div class="s"><b>04</b>주간회의 공유</div></div>
+          <div class="bars" style="margin-top:20px">
+            <div class="b"><span>최초 계약</span><div class="track"><div class="fill g" data-w="33.3"></div></div><span class="v">3개월</span></div>
+            <div class="b"><span>최종 근무</span><div class="track"><div class="fill" data-w="100"></div></div><span class="v">9개월</span></div>
+          </div>
+        </div>
+        <div class="ph2">
+          <figure class="photo"><img class="ph" loading="lazy" src="img/kakao_gift.jpg" style="object-position:50% 85%" alt="카카오모빌리티 동료들의 롤링페이퍼"><figcaption>공간정보운영파트 동료들과</figcaption></figure>
+          <figure class="photo"><img class="ph" loading="lazy" src="img/tf.jpg" alt="TF 팀원들과 함께"><figcaption>TF 팀원들과</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="case rev rv">
+      <div class="txt">
+        <h3>결과를 보고 전략을 고쳐,<br>점유율을 두 배로</h3>
+        <div class="meta">MRU International Marketing · 5인 다국적 팀 · 10년 시뮬레이션 (2025 가을)</div>
+        <p>20개 지표에 가중치를 두어 중남미 6개국 중 멕시코를 첫 진출지로 정했습니다. 초반 저가 전략으로 손실이 났지만, 매년 결과를 보고 가격·구성·예산을 조정해 회복했습니다.</p>
+        <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>집행 후 ROAS·CPA를 보고 예산과 소재를 다시 배분하겠습니다.</p></div>
+      </div>
+      <div class="case-vis">
+        <div class="panel"><h5>YEAR 1 → YEAR 10 · 팀 시뮬레이션 결과</h5><div class="slopes" id="slopes"></div></div>
+      </div>
+    </div>
+
+    <div class="mini">
+      <div class="mc rv"><div class="th"><img class="ph" loading="lazy" src="img/parking.jpg" alt="불법 주정차 히트맵"></div><div class="bd"><div class="k">MAPSEE · 공모전 3등</div><h4>"주차장이 부족하다"는 통념 검증</h4><p>주차면 2,473면과 방문객 상관계수 0.446을 근거로, 신규 주차장 대신 유휴 주차장 공유를 제안했습니다.</p></div></div>
+      <div class="mc rv"><div class="th"><img class="ph" loading="lazy" src="img/uwg_pres.jpg" alt="UWG 발표"></div><div class="bd"><div class="k">UWG · 2SFCA</div><h4>어린이병원 접근성 분석</h4><p>인구·병상·이동시간을 반영해 수도권 접근성 격차를 지도로 시각화했습니다.</p></div></div>
+      <div class="mc rv"><div class="bd"><div class="k">TOOLS · CERT</div><h4>Power BI(A-) · SQLD · ADsP</h4><p>캘거리시 건축허가 데이터를 정제해 대시보드를 만들었고, 공간 데이터 공모전에서 2회 수상했습니다.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 TEAMWORK ================= -->
+<section class="comp" id="c2">
+  <div class="wrap">
+    <div class="c-head rv"><div class="c-no">02</div><div><div class="c-key">협동심</div><h2 class="c-title kw">TEAMWORK</h2></div></div>
+    <p class="c-one rv">여러 사람이 얽힌 과정에서 막히는 지점을 찾고, 모두가 덜 수고롭게 일하도록 연결합니다.</p>
+    <div class="jdchips rv"><b>JD</b><span class="chip">커뮤니케이션·협업</span><span class="chip">광고주 문의 대응</span><span class="chip">AI 활용</span></div>
+
+    <div class="case rv">
+      <div class="txt">
+        <h3>데스크·의료진·고객 사이,<br>응대 과정을 절반으로</h3>
+        <div class="meta">리트머스성형외과 · 외국인 고객 영어 통역·상담 · 2026 하반기 – 현재</div>
+        <p>해외 고객 문의 하나에 데스크, 통역, 의료진, 마케팅팀이 차례로 얽혀 답이 늦었습니다. 상황별 영문 안내문이 나오는 ChatGPT 프롬프트와 매뉴얼을 만들어 팀이 함께 쓰도록 했고, 보내는 답변은 실시간으로 검수했습니다.</p>
+        <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>광고주, 디자이너, 매체 담당자 사이에서 요청과 피드백이 빠르게 오가도록 돕겠습니다.</p></div>
+      </div>
+      <div class="case-vis">
+        <div class="panel">
+          <h5>PROCESS · 6단계 → 4단계</h5>
+          <div class="flow">
+            <div class="s"><b>1</b>데스크 확인</div><div class="s x"><b>2</b>통역 확인</div><div class="s"><b>3</b>의료진·마케팅팀</div>
+            <div class="s x"><b>4</b>통역에 전달</div><div class="s x"><b>5</b>통역 번역</div><div class="s ai"><b>AI</b>프롬프트 → 답변</div>
+          </div>
+          <div class="bars" style="margin-top:20px">
+            <div class="b"><span>기존 응답 시간</span><div class="track"><div class="fill g" data-w="100"></div></div><span class="v">100</span></div>
+            <div class="b"><span>AI 도입 후</span><div class="track"><div class="fill" data-w="48"></div></div><span class="v">50 이하</span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h5>CUSTOMER JOURNEY</h5>
+          <div class="journey-line">
+            <div class="jstep"><i>1</i><b>유입</b><span>Reddit · TikTok</span></div>
+            <div class="jstep"><i>2</i><b>상담·예약</b><span>WhatsApp · LINE</span></div>
+            <div class="jstep"><i>3</i><b>통역</b><span>의료진 ↔ 고객</span></div>
+            <div class="jstep"><i>4</i><b>사후관리</b><span>귀국 후 채팅</span></div>
+            <div class="jstep"><i>5</i><b>후기</b><span>리뷰·콘텐츠</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case rev rv">
+      <div class="txt">
+        <h3>5개 대학 연합 행사,<br>목표의 2배 후원 유치</h3>
+        <div class="meta">지리학과 학생회 총무 · 제1회 Geo Cup 운영위원회 (2022)</div>
+        <p>회장단이 기업을 찾아가는 동안 저는 대학생 행사 접점·ESG 관심도를 기준으로 약 20개 기업을 추려 맞춤 제안서를 썼습니다. 운영위원회 구성을 제안해 5개 대학의 소통 창구도 정리했습니다. 축제 부스는 원가와 옆 부스 가격을 비교해 원재료비의 약 2배 매출을 냈습니다.</p>
+      </div>
+      <div class="case-vis">
+        <div class="panel">
+          <h5>SPONSOR FUNNEL</h5>
+          <div class="funnel"><div class="f">대학생 접점 × ESG 기준</div><div class="f">약 20개 기업 맞춤 제안</div><div class="f">2곳 후원 확보</div></div>
+          <div class="bars" style="margin-top:14px">
+            <div class="b"><span>내부 목표</span><div class="track"><div class="fill g" data-w="50"></div></div><span class="v">1곳</span></div>
+            <div class="b"><span>실제 결과</span><div class="track"><div class="fill" data-w="100"></div></div><span class="v">2곳</span></div>
+          </div>
+        </div>
+        <div class="ph2">
+          <figure class="photo"><img class="ph" loading="lazy" src="img/council1.jpg" alt="학생회 행사"><figcaption>학생회 행사</figcaption></figure>
+          <figure class="photo"><img class="ph" loading="lazy" src="img/mt.jpg" alt="학과 MT"><figcaption>130명 규모 학과 MT</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="mini">
+      <div class="mc rv"><div class="th"><img class="ph" loading="lazy" src="img/council2.jpg" alt="학생회 행사 운영"></div><div class="bd"><div class="k">STUDENT COUNCIL · 2022</div><h4>학생회 총무, 행사 예산·운영</h4><p>130명 규모 MT와 학과 행사의 예산과 준비를 맡았습니다.</p></div></div>
+      <div class="mc rv"><div class="bd"><div class="k">CULCOM · 2024</div><h4>20대부터 60대까지, 스터디 리더</h4><p>굳어 있던 대화에 세대별 관심사를 먼저 꺼내 분위기를 바꾸고, 월별 교류 행사를 열었습니다.</p></div></div>
+      <div class="mc rv"><div class="th"><img class="ph" loading="lazy" src="img/band.jpg" alt="밴드 아드레날린"></div><div class="bd"><div class="k">BAND · 2021 – 2023</div><h4>밴드 '아드레날린' 드러머</h4><p>합주의 박자를 잡으며 각자의 소리를 하나의 무대로 맞췄습니다.</p></div></div>
+      <div class="mc rv"><div class="th"><img class="ph" loading="lazy" src="img/mentor.jpg" alt="전공 멘토링"></div><div class="bd"><div class="k">MENTORING · 2024</div><h4>중학교 8곳, 전공 멘토링 9회</h4><p>중학생 눈높이에 맞춰 지리학을 설명했습니다.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 CHALLENGE (GLOBE) ================= -->
+<section id="c3" class="dark-sec">
+  <div class="wrap intro">
+    <div class="c-head rv"><div class="c-no">03</div><div><div class="c-key">도전</div><h2 class="c-title kw">CHALLENGE</h2></div></div>
+    <p class="c-one rv">기회를 기다리기보다 먼저 만들었습니다. 교환학생 비용은 아르바이트와 인턴 급여로, 연수는 장학금으로 마련했습니다.</p>
+    <div class="ch-stats rv">
+      <div><b data-count="3">0</b><span>개국 교환·연수</span></div>
+      <div><b data-count="4130" data-comma="1">0</b><span>m 안나푸르나 BC</span></div>
+      <div><b data-count="5">0</b><span>과목 영어 수강 (MRU)</span></div>
+    </div>
+    <div class="jdchips rv"><b>JD</b><span class="chip">관습 탈피 · 주도적 문제 해결</span><span class="chip">마켓 크리에이터 · 새 시장 발굴</span></div>
+    <p class="scroll-hint rv">↓ 스크롤하면 지구본을 따라 이동하고, 사진을 누르면 크게 볼 수 있습니다</p>
+  </div>
+  <div class="jr-scroll" id="jrScroll">
+    <div class="jr-stage">
+      <svg id="globe"></svg>
+      <div class="halo"></div>
+      <div class="cards" id="cards"></div>
+      <div class="jr-steps" id="jrSteps"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 CREATIVE ================= -->
+<section class="comp" id="c4">
+  <div class="wrap">
+    <div class="c-head rv"><div class="c-no">04</div><div><div class="c-key">콘텐츠 기획력</div><h2 class="c-title kw">CREATIVE</h2></div></div>
+    <p class="c-one rv">영상과 기사를 직접 만들었고, 3개국에서 영어로 발표하며 복잡한 내용을 쉽게 전하는 법을 익혔습니다.</p>
+    <div class="jdchips rv"><b>JD</b><span class="chip">크리에이티브(텍스트·이미지·영상) 기획</span><span class="chip">크리에이티브 포트폴리오</span></div>
+    <div class="case rv">
+      <div class="txt">
+        <h3>기획·촬영·편집까지 혼자 해 본 크리에이터</h3>
+        <div class="meta">YouTube 'BINGARIN' 여행 VLOG · Premiere Pro / VLLO · 스마트관광신문 여담기자단</div>
+        <p>보는 사람이 끝까지 머무는 영상은 무엇이 다른지 궁금해 채널을 운영했습니다. 기자단에서는 로컬 크리에이터로 국내 여러 지역을 소개하는 기사를 썼습니다.</p>
+        <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>텍스트·이미지·영상 소재를 직접 기획하고, 어떤 소재가 구매로 이어지는지 숫자로 확인하겠습니다.</p></div>
+        <p style="margin-top:16px"><a class="btn" href="https://youtube.com/@BINGARIN" target="_blank" rel="noopener">YouTube 채널 보기 →</a></p>
+        <p class="tip" style="margin-top:8px">버튼을 누르면 새 창에서 채널이 열립니다.</p>
+      </div>
+      <div class="case-vis">
+        <div class="panel">
+          <h5>PRESENTATIONS IN ENGLISH · 3개국</h5>
+          <div class="strip">
+            <figure class="photo"><img class="ph" loading="lazy" src="img/pres_pl.jpg" alt="폴란드 발표"><figcaption>Poland</figcaption></figure>
+            <figure class="photo"><img class="ph" loading="lazy" src="img/pres_us.jpg" alt="미국 발표"><figcaption>USA</figcaption></figure>
+            <figure class="photo"><img class="ph" loading="lazy" src="img/pres_ca.jpg" alt="캐나다 발표"><figcaption>Canada</figcaption></figure>
+            <figure class="photo"><img class="ph" loading="lazy" src="img/equifax.jpg" alt="캐나다 발표 2"><figcaption>Canada</figcaption></figure>
+          </div>
+          <div class="cap" style="margin-top:10px">교환·연수 중 팀 프로젝트는 모두 제가 발표를 맡았습니다.</div>
+        </div>
+        <div class="ph2">
+          <figure class="photo"><img class="ph" loading="lazy" src="img/dinner.jpg" alt="Korean Dinner Night"><figcaption>Korean Dinner Night 기획</figcaption></figure>
+          <figure class="photo"><img class="ph" loading="lazy" src="img/uwg_pres.jpg" alt="UWG 발표"><figcaption>UWG 팀 대표 발표</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TIMELINE ================= -->
+<section class="block" id="timeline">
+  <div class="wrap">
+    <div class="rv">
+      <div class="label">TIMELINE</div>
+      <h2 class="title">2021년부터 지금까지,<br>한 화면으로 보는 타임라인</h2>
+      <p class="desc">학업·해외, 일, 대외활동, 수상·자격을 한 시간 축에 정리했습니다.</p>
+    </div>
+    <div class="gantt rv"><svg id="gantt" viewBox="0 0 1100 420"></svg></div>
+    <div class="g-note">연 단위로만 기억하는 활동은 해당 연도 전체 구간으로 표시했습니다.</div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="block soft" id="skills">
+  <div class="wrap">
+    <div class="rv"><div class="label">EDUCATION · SKILLS</div><h2 class="title">학력, 어학·자격, 도구</h2></div>
+    <div class="sk-grid">
+      <div class="sk rv"><h4>EDUCATION</h4><ul>
+        <li><span>경희대학교 지리학과</span><span>2027.02 졸업예정</span></li>
+        <li><span>경희대학교 경영학과</span><span>복수전공</span></li>
+        <li><span>Mount Royal University</span><span>교환 · 2025</span></li>
+        <li><span>Adam Mickiewicz University</span><span>교환 · 약 6개월</span></li>
+        <li><span>University of West Georgia</span><span>GIS 연수 · 2023</span></li>
+      </ul></div>
+      <div class="sk rv"><h4>LANGUAGE · CERTIFICATE</h4><ul>
+        <li><span>OPIc 영어</span><span>IH</span></li>
+        <li><span>TOEFL ITP</span><span>577점 · 2024.12</span></li>
+        <li><span>SQLD</span><span>SQL 개발자</span></li>
+        <li><span>ADsP</span><span>데이터분석 준전문가</span></li>
+        <li><span>영어 의료 통역·상담</span><span>현업 사용 중</span></li>
+      </ul></div>
+      <div class="sk rv"><h4>TOOLS</h4><ul>
+        <li><span>AI</span><span>ChatGPT 프롬프트 설계</span></li>
+        <li><span>Data</span><span>Excel · SQL · Power BI</span></li>
+        <li><span>Spatial</span><span>ArcGIS · LiDAR · SketchUp</span></li>
+        <li><span>Creative</span><span>Premiere Pro · VLLO</span></li>
+        <li><span>Channel</span><span>Instagram · TikTok · Reddit · Google</span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLOSING ================= -->
+<section id="closing">
+  <div class="wrap">
+    <div class="rv"><div class="label">WHY ECHO MARKETING</div><div class="big">Don't follow the usual.<br>Find a better answer.</div></div>
+    <div class="body rv">
+      <p>퍼포먼스 마케터는 고객의 반응을 데이터로 확인하고, 그 결과로 다음 실행을 바꾸는 사람이라고 생각합니다.</p>
+      <p>저는 늘 <strong>"원래 이렇게 해 왔다"</strong>는 방식에 질문하는 쪽을 택했고, 그 답을 숫자로 증명해 왔습니다. 에코마케팅의 마켓 크리에이터로서 익숙한 방식에 질문하고, 더 나은 답을 고객사의 매출로 보여드리겠습니다.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap rv">
+    <h2>읽어 주셔서 감사합니다.</h2>
+    <p>더 궁금하신 점이 있으시면 편하게 연락 주십시오. 이메일 버튼을 누르면 메일 작성 창이 열립니다.</p>
+    <div class="btns" id="btns"></div>
+    <div class="copy">© 2026 Song Hyerin</div>
+  </div>
+</footer>
+
+<script>
+/* ===== 연락처: 값을 채우면 버튼이 나타납니다 ===== */
+const CONTACT = { email:"fawn7367@naver.com", youtube:"https://youtube.com/@BINGARIN", linkedin:"" };
+(function(){const box=document.getElementById('btns');const add=(h,t,p)=>{const a=document.createElement('a');a.href=h;a.textContent=t;a.className='btn'+(p?' primary':'');if(!h.startsWith('mailto')){a.target='_blank';a.rel='noopener'}box.appendChild(a)};
+if(CONTACT.email)add('mailto:'+CONTACT.email,CONTACT.email,true);if(CONTACT.linkedin)add(CONTACT.linkedin,'LinkedIn');if(CONTACT.youtube)add(CONTACT.youtube,'YouTube BINGARIN',!CONTACT.email)})();
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ===== Lightbox ===== */
+(function(){const lb=document.getElementById('lb'),im=lb.querySelector('img');
+ document.addEventListener('click',e=>{const t=e.target.closest('img.ph, img.zoom');if(!t)return;e.preventDefault();im.src=t.currentSrc||t.src;im.alt=t.alt;lb.classList.add('on')});
+ lb.addEventListener('click',()=>lb.classList.remove('on'));addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')})})();
+/* ===== Slope charts ===== */
+const SL=[['제조사 매출 점유율',8.46,17.3,v=>v.toFixed(v<10?2:1)+'%','+8.8%p'],['브랜드 자산 지수(BEI)',59,78,v=>Math.round(v),'+19'],['판매량 (개)',1.69,3.69,v=>v.toFixed(2)+'억','2.2배'],['누적 순기여이익',2.19,353.7,v=>'$'+(v<10?v.toFixed(2):v.toFixed(1))+'M','161배']];
+(function(){const box=$('#slopes');SL.forEach(([n,a,b,f,up])=>{const W=200,H=96,y0=78,y1=22;const d=document.createElement('div');d.className='slope';
+ d.innerHTML=`<div class="n">${n}</div><svg viewBox="0 0 ${W} ${H}"><path class="ar" d="M20 ${y0} C80 ${y0} 120 ${y1} 180 ${y1} L180 ${H-6} L20 ${H-6}Z"/><line x1="20" x2="180" y1="${H-6}" y2="${H-6}" stroke="#DCE3EE"/><path class="ln" d="M20 ${y0} C80 ${y0} 120 ${y1} 180 ${y1}"/><circle cx="20" cy="${y0}" r="4" fill="#9FB4D6"/><circle cx="180" cy="${y1}" r="5" fill="#0B1B3A"/><text x="24" y="${y0-9}">${f(a)}</text><text class="v" x="176" y="${y1-8}" text-anchor="end">${f(b)}</text><text class="up" x="100" y="${H-12}" text-anchor="middle">${up}</text><text x="20" y="${H+0}" font-size="9">Y1</text><text x="172" y="${H+0}" font-size="9">Y10</text></svg>`;
+ box.appendChild(d);const p=d.querySelector('.ln');const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L;p.style.transition='stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)';p.dataset.anim='1'})})();
+
+/* ===== Count-up ===== */
+function countUp(el){const t=+el.dataset.count,dec=+(el.dataset.dec||0),suf=el.dataset.suf||'',comma=el.dataset.comma;const s=performance.now(),D=reduce?0:1400;
+ (function f(n){const k=D?Math.min((n-s)/D,1):1;const e=1-Math.pow(1-k,3);let v=(t*e).toFixed(dec);if(comma)v=Number(v).toLocaleString();el.textContent=v+suf;if(k<1)requestAnimationFrame(f)})(s)}
+
+/* ===== Reveal + chart triggers ===== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');
+ el.querySelectorAll('.fill[data-w]').forEach(f=>f.style.width=f.dataset.w+'%');
+ el.querySelectorAll('[data-count]').forEach(c=>{if(!c.dataset.done){c.dataset.done=1;countUp(c)}});
+ el.querySelectorAll('[data-anim]').forEach(p=>p.style.strokeDashoffset=0);
+ const g=el.querySelector('#gArc');if(g)g.style.strokeDashoffset=251.3*(1-0.446);
+ io.unobserve(el)}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* ===== Opening doors ===== */
+const opening=$('#opening'),dT=$('#doorTop'),dB=$('#doorBottom'),seam=$('#seam'),inside=$('#inside'),nav=$('#nav'),bar=$('#progress');
+let kpiDone=false;const ease=t=>1-Math.pow(1-t,3);
+function onOpen(){const vh=innerHeight,range=opening.offsetHeight-vh;const raw=Math.min(Math.max(scrollY/(range*.75),0),1),p=ease(raw);
+ dT.style.transform=`translateY(${-p*50}vh)`;dB.style.transform=`translateY(${p*50}vh)`;
+ seam.style.opacity=raw>.01&&raw<.35?1-raw/.35:0;inside.style.opacity=.15+.85*p;inside.style.transform=`scale(${.95+.05*p})`;
+ if(raw>.6&&!kpiDone){kpiDone=true;$$('.kpi [data-count]').forEach(c=>{c.dataset.done=1;countUp(c)})}
+ const jr=$('#c3').getBoundingClientRect();const inDark=(jr.top<60&&jr.bottom>60)||$('#closing').getBoundingClientRect().top<60&&$('#closing').getBoundingClientRect().bottom>60;
+ nav.classList.toggle('light',raw>.55&&!inDark);nav.classList.toggle('dark',inDark);
+ bar.style.width=(scrollY/(document.documentElement.scrollHeight-vh)*100)+'%'}
+addEventListener('scroll',onOpen,{passive:true});addEventListener('resize',onOpen);onOpen();
+
+/* ===== Gantt ===== */
+(function(){const svg=$('#gantt');const X0=2021,X1=2027.2,L=150,R=1080,top=44,laneH=88;const x=v=>L+(v-X0)/(X1-X0)*(R-L);
+ const lanes=['학업·해외','일·인턴','대외활동','수상·자격'];
+ const ym=(y,m)=>y+(m-1)/12;
+ const bars=[
+  [0,ym(2021,3),ym(2027,2),'경희대학교 지리학 · 경영학 복수전공','#C9D6EC',0],
+  [0,ym(2023,6.9),ym(2023,7.7),'UWG GIS 연수','#4C7DD6',1],
+  [0,ym(2023,9),ym(2024,2),'폴란드 AMU 교환','#2F5FB3',1],
+  [0,ym(2025,9),ym(2025,12.9),'캐나다 MRU 교환','#16305E',1],
+  [1,ym(2021,1),ym(2022,12.9),'카페 매장 근무','#C9D6EC',0],
+  [1,ym(2024,8),ym(2025,5.9),'카카오모빌리티 인턴','#0B1B3A',0],
+  [1,ym(2026,1),ym(2026,12.9),'CJ CGV','#C9D6EC',1],
+  [1,ym(2026,9),ym(2026,12.9),'리트머스 해외고객','#2F5FB3',2],
+  [2,ym(2022,1),ym(2022,12.9),'학생회 총무 · Geo Cup','#2F5FB3',0],
+  [2,ym(2023,3),ym(2023,6.9),'전통시장 조사','#4C7DD6',1],
+  [2,ym(2024,1),ym(2024,12.9),'Culcom 스터디 리더','#9FB4D6',0],
+  [2,ym(2024,4),ym(2024,7.5),'전공 멘토링','#4C7DD6',1],
+  [2,ym(2026,6),ym(2026,9.9),'학부연구생','#16305E',1],
+ ];
+ const pts=[[3,ym(2021,7),'공모전 은상'],[3,ym(2023,6),'공모전 3등'],[3,ym(2024,12),'TOEFL ITP 577']];
+ let h='';
+ for(let y=X0;y<=2027;y++){h+=`<line x1="${x(y)}" x2="${x(y)}" y1="${top-14}" y2="${top+laneH*4}" stroke="#EEF2F8"/><text x="${x(y)+4}" y="${top-20}" font-size="12" font-weight="700" fill="#16305E">${y}</text>`}
+ lanes.forEach((l,i)=>{h+=`<text x="0" y="${top+i*laneH+laneH/2}" font-size="13" font-weight="800" fill="#0B1B3A">${l}</text>${i?`<line x1="0" x2="${R}" y1="${top+i*laneH}" y2="${top+i*laneH}" stroke="#E4E8EF"/>`:''}`});
+ bars.forEach(([ln,a,b,t,c,row],k)=>{const y=top+ln*laneH+10+row*25;const w=Math.max(x(b)-x(a),6);const dark=['#0B1B3A','#16305E','#2F5FB3'].includes(c);
+  const fits=w>t.length*11.5;h+=`<g><rect class="bar" x="${x(a)}" y="${y}" width="${w}" height="20" rx="6" fill="${c}" style="transition-delay:${k*70}ms"/><text class="pt" x="${fits?x(a)+8:x(b)+6}" y="${y+14}" font-size="11.5" font-weight="600" fill="${fits&&dark?'#fff':'#26324A'}" style="transition-delay:${k*70+500}ms">${t}</text></g>`});
+ pts.forEach(([ln,a,t],k)=>{const y=top+ln*laneH+laneH/2;h+=`<g class="pt" style="transition-delay:${900+k*120}ms"><circle cx="${x(a)}" cy="${y}" r="7" fill="#0B1B3A"/><circle cx="${x(a)}" cy="${y}" r="12" fill="none" stroke="#4C7DD6" stroke-opacity=".5"/><text x="${x(a)}" y="${y+(k%2?-18:28)}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#16305E">${t}</text></g>`});
+ const now=x(ym(2026,12.3));h+=`<line x1="${now}" x2="${now}" y1="${top-10}" y2="${top+laneH*4}" stroke="#D9534F" stroke-dasharray="4 4" stroke-width="1.5"/><text x="${now}" y="${top+laneH*4+16}" text-anchor="middle" font-size="11" font-weight="700" fill="#D9534F">NOW</text>`;
+ svg.innerHTML=h;svg.setAttribute('viewBox',`0 0 1100 ${top+laneH*4+24}`);
+ new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){svg.classList.add('in');o.disconnect()}}),{threshold:.2}).observe(svg)})();
+</script>
+
+<!-- ===== Journey globe (d3) ===== -->
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+const FOCUS={"campus": "50% 82%", "uwg_lab": "55% 40%", "stonemt": "45% 55%", "emory": "50% 80%", "dinner": "55% 40%", "badminton": "55% 35%", "zakopane": "50% 55%", "esn": "50% 70%", "lennon": "40% 72%", "sahara": "50% 72%", "abc": "38% 70%", "kakao_gift": "50% 78%", "tf": "55% 55%", "banff": "50% 78%", "banff_intl": "50% 62%"};
+const STOPS=[
+ {c:[127.05,37.59],z:2.4,step:'2021 · START',pl:'Seoul, Korea',t:'경희대학교 입학',p:'지리학을 주전공으로, 경영학을 복수전공으로 시작했습니다. 데이터로 공간과 사람을 읽는 법을 배웠습니다.',img:['campus']},
+ {c:[-85.1,33.58],z:2.6,step:'2023.06 – 07 · DATA',pl:'Georgia, USA',t:'UWG GIS 전공연수',p:'현지 데이터로 LiDAR를 처리하고 2SFCA 접근성 분석을 해 팀을 대표해 영어로 발표했습니다.',img:['uwg_lab','stonemt','emory']},
+ {c:[16.93,52.41],z:2.8,step:'약 6개월 · GLOBAL',pl:'Poznań, Poland',t:'Adam Mickiewicz University 교환',p:'영어로 GIS를 공부하고, Korean Dinner Night를 열어 여러 나라 친구들과 음식을 나눴습니다.',img:['dinner','badminton','zakopane']},
+ {c:[14.42,50.09],z:3.2,step:'ESN TRIP',pl:'Prague, Czech Republic',t:'유럽 교환학생 네트워크',p:'ESN 여행으로 유럽 각국의 학생들과 어울리며 다른 문화의 기준을 배웠습니다.',img:['esn','lennon']},
+ {c:[-4.0,31.1],z:2.4,step:'CHALLENGE',pl:'Sahara Desert',t:'국적이 다른 친구들과 사막으로',p:'낯선 곳일수록 걱정하기 전에 먼저 가 보고 판단했습니다.',img:['sahara']},
+ {c:[83.88,28.53],z:2.8,step:'CHALLENGE',pl:'Annapurna, Nepal',t:'해발 4,130m 베이스캠프',p:'끝까지 올라 완주하며, 오르기 위해 내려가는 구간도 필요하다는 것을 배웠습니다.',img:['abc']},
+ {c:[127.11,37.4],z:2.6,step:'2024.08 – 2025.05 · DATA',pl:'Pangyo, Korea',t:'카카오모빌리티 인턴',p:'회차당 약 5만 건의 도로 데이터를 검수했습니다. 진행률 관리표와 오류 분류 체계를 만들고, 제안한 툴 기능을 실제로 반영시켰습니다.',img:['kakao_gift','tf']},
+ {c:[-114.07,51.05],z:2.6,step:'2025 가을 · MARKETING',pl:'Calgary, Canada',t:'Mount Royal University 교환',p:'경영 과목 5개를 영어로 듣고, 마케팅 시뮬레이션에서 점유율을 8.46%에서 17.3%로 올렸습니다.',img:['banff','banff_intl']},
+ {c:[127.12,37.51],z:3.2,step:'NEXT',pl:'Songpa, Seoul',t:'다음 목적지, 에코마케팅',p:'다음 그래프는 고객사의 매출 위에 그리겠습니다.',img:[],next:true},
+];
+(async function(){
+ const scroller=document.getElementById('jrScroll'),cardsBox=document.getElementById('cards'),stepsBox=document.getElementById('jrSteps');
+ scroller.style.height=(STOPS.length*80+100)+'vh';
+ STOPS.forEach((s,i)=>{const d=document.createElement('div');d.className='jc'+(s.next?' next':'');
+  d.innerHTML=(s.next?`<div class="pics">Create<br>the Next.</div>`:`<div class="pics n${s.img.length}">${s.img.map(k=>`<img class="zoom" src="${(window.IMG_MAP&&IMG_MAP[k])||'img/'+k+'.jpg'}" style="object-position:${FOCUS[k]||'50% 50%'}" alt="${s.t}" loading="lazy">`).join('')}</div>`)+`<div class="bd"><div class="step">${String(i+1).padStart(2,'0')} · ${s.step}</div><h4>${s.t}</h4><div class="pl">${s.pl}</div><p>${s.p}</p>${s.next?'':'<div class="hint">사진을 누르면 크게 볼 수 있습니다</div>'}</div>`;
+  cardsBox.appendChild(d);stepsBox.appendChild(document.createElement('i'))});
+ const cards=[...cardsBox.children],dots=[...stepsBox.children];
+ let land=null;
+ if(typeof d3!=='undefined'&&typeof topojson!=='undefined'){try{const w=await d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json');land=topojson.feature(w,w.objects.land)}catch(e){}}
+ const svg=document.getElementById('globe');
+ let render=()=>{};
+ if(land){
+  const S=d3.select(svg);S.html(`<defs><radialGradient id="ocean" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#13284F"/><stop offset="1" stop-color="#070F22"/></radialGradient></defs>`);
+  const sph=S.append('path').attr('class','sphere'),grat=S.append('path').attr('class','grat'),lnd=S.append('path').attr('class','land'),
+   ghost=S.append('path').attr('class','ghost'),route=S.append('path').attr('class','route'),pins=S.append('g'),plane=S.append('circle').attr('class','plane').attr('r',5);
+  const proj=d3.geoOrthographic().clipAngle(90).precision(.5),path=d3.geoPath(proj),gr=d3.geoGraticule10();
+  const pinSel=pins.selectAll('g').data(STOPS).join('g');pinSel.append('circle').attr('class',d=>'pin'+(d.next?' next':'')).attr('r',4.5);
+  pinSel.append('text').attr('class','plab').attr('x',9).attr('y',4).text(d=>d.pl.split(',')[0]);
+  const all={type:'LineString',coordinates:STOPS.map(s=>s.c)};
+  render=t=>{const W=svg.clientWidth,H=svg.clientHeight,mob=W<820;
+   const i=Math.min(Math.floor(t),STOPS.length-2),f=t-i,e=f<.5?2*f*f:1-Math.pow(-2*f+2,2)/2;
+   const a=STOPS[i],b=STOPS[i+1];const cen=d3.geoInterpolate(a.c,b.c)(e);
+   const dist=d3.geoDistance(a.c,b.c);const dip=1-Math.min(dist/2.2,.62)*Math.sin(Math.PI*e);
+   const base=Math.min(W,H)*(mob?.36:.42);const k=(a.z+(b.z-a.z)*e)*dip;
+   proj.rotate([-cen[0],-cen[1]]).scale(base*k).translate([mob?W/2:W*.66,mob?H*.2:H/2]);
+   sph.attr('d',path({type:'Sphere'}));grat.attr('d',path(gr));lnd.attr('d',path(land));ghost.attr('d',path(all));
+   const cur=d3.geoInterpolate(a.c,b.c)(e);const done=STOPS.slice(0,i+1).map(s=>s.c).concat([cur]);
+   route.attr('d',path({type:'LineString',coordinates:done}));
+   const pp=proj(cur);plane.attr('cx',pp[0]).attr('cy',pp[1]);
+   pinSel.attr('transform',d=>{const q=proj(d.c);return `translate(${q[0]},${q[1]})`}).style('display',(d,j)=>d3.geoDistance(d.c,cen)>1.45?'none':null).style('opacity',(d,j)=>j<=Math.round(t)?1:.35);
+   pinSel.select('text').style('display',(d,j)=>j===Math.round(t)?null:'none')};
+ }else{svg.style.display='none'}
+ function onJ(){const r=scroller.getBoundingClientRect(),vh=innerHeight;const p=Math.min(Math.max(-r.top/(r.height-vh),0),1);const t=p*(STOPS.length-1);
+  const on=Math.round(t);cards.forEach((c,j)=>c.classList.toggle('on',j===on));dots.forEach((d,j)=>d.classList.toggle('on',j===on));render(t)}
+ let tick=false;addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{onJ();tick=false})}},{passive:true});addEventListener('resize',onJ);onJ();
+})();
+</script>
+</body>
+</html>
