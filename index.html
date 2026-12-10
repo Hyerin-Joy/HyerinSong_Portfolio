@@ -18,6 +18,9 @@
 html{scroll-behavior:smooth}
 h1,h2,h3,h4,h5,.title,.c-title,.core p,.cap,.mc p,.jc p,.pm p,.c-one,.desc,.lead,figcaption,.kpi span,.ch-stats span{text-wrap:balance}
 p,li{text-wrap:pretty}
+.swipe{display:none}
+@media(max-width:900px){.swipe{display:block;margin-top:28px;font-size:12.5px;font-weight:600;color:var(--blue)}#timeline .gantt{margin-top:10px}}
+@media(max-width:600px){.inside .eyebrow{font-size:11px;letter-spacing:.12em}}
 .nw{white-space:nowrap}
 .sk li span:last-child{white-space:nowrap}
 .c-key{letter-spacing:.1em!important}
@@ -555,6 +558,7 @@ footer p{margin-top:8px;color:var(--muted)}
       <h2 class="title">2021년부터 지금까지,<br>한 화면으로 보는 타임라인</h2>
       <p class="desc">학업, 일, 대외활동, 수상을 한 시간 축에 정리했습니다.</p>
     </div>
+    <div class="swipe">← 옆으로 밀어서 전체 기간을 볼 수 있습니다 →</div>
     <div class="gantt rv"><svg id="gantt" viewBox="0 0 1100 420"></svg></div>
     <div class="g-note">연 단위로만 기억하는 활동은 해당 연도 전체 구간으로 표시했습니다.</div>
   </div>
