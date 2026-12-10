@@ -18,6 +18,11 @@
 html{scroll-behavior:smooth}
 h1,h2,h3,h4,h5,.title,.c-title,.core p,.cap,.mc p,.jc p,.pm p,.c-one,.desc,.lead,figcaption,.kpi span,.ch-stats span{text-wrap:balance}
 p,li{text-wrap:pretty}
+.nw{white-space:nowrap}
+.sk li span:last-child{white-space:nowrap}
+.c-key{letter-spacing:.1em!important}
+#closing .big span{display:block;white-space:nowrap}
+@media(max-width:600px){#closing .big{font-size:7vw}.big-en{font-size:12.5vw}}
 .tip{font-size:12.5px;color:var(--blue);font-weight:600;margin-top:10px}
 #c3 .tip{color:var(--sky)}
 body{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--text);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all}
@@ -374,14 +379,14 @@ footer p{margin-top:8px;color:var(--muted)}
     <div class="case rv">
       <div class="txt">
         <h3>"절반쯤 했어요"를 진행률 숫자로</h3>
-        <div class="meta">카카오모빌리티 공간정보기획팀 인턴 · 2024.08 – 2025.05</div>
+        <div class="meta">카카오모빌리티 공간정보기획팀 인턴 <span class="nw">2024.08 – 2025.05</span></div>
         <p>회차당 약 5만 건의 도로 정보를 여러 명이 검수했지만 진행 상황은 말로만 공유됐습니다. Excel로 작업자별 진행률 관리표를 만들고, 오류를 유형별로 분류했습니다. 제가 만든 절차 문서는 신규 인턴 교육 자료가 됐습니다.</p>
         <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>매체·소재별 지표를 같은 기준으로 묶은 데일리 리포트로 성과가 새는 곳을 먼저 찾겠습니다.</p></div>
       </div>
       <div class="case-vis">
         <div class="panel">
           <h5>REPORTING FLOW</h5>
-          <div class="flow"><div class="s"><b>01</b>검수 목록 정리</div><div class="s"><b>02</b>VLOOKUP·IF 집계</div><div class="s"><b>03</b>피벗 시각화</div><div class="s"><b>04</b>주간회의 공유</div></div>
+          <div class="flow"><div class="s"><b>01</b>검수 목록 정리</div><div class="s"><b>02</b>함수로 자동 집계</div><div class="s"><b>03</b>피벗 시각화</div><div class="s"><b>04</b>주간회의 공유</div></div>
           <div class="bars" style="margin-top:20px">
             <div class="b"><span>최초 계약</span><div class="track"><div class="fill g" data-w="33.3"></div></div><span class="v">3개월</span></div>
             <div class="b"><span>최종 근무</span><div class="track"><div class="fill" data-w="100"></div></div><span class="v">9개월</span></div>
@@ -397,7 +402,7 @@ footer p{margin-top:8px;color:var(--muted)}
     <div class="case rev rv">
       <div class="txt">
         <h3>결과를 보고 전략을 고쳐,<br>점유율을 두 배로</h3>
-        <div class="meta">MRU International Marketing · 5인 다국적 팀 · 10년 시뮬레이션 (2025 가을)</div>
+        <div class="meta">MRU International Marketing · 5인 다국적 팀 <span class="nw">2025 가을</span></div>
         <p>20개 지표에 가중치를 두어 중남미 6개국 중 멕시코를 첫 진출지로 정했습니다. 초반 저가 전략으로 손실이 났지만, 매년 결과를 보고 가격·구성·예산을 조정해 회복했습니다.</p>
         <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>집행 후 ROAS·CPA를 보고 예산과 소재를 다시 배분하겠습니다.</p></div>
       </div>
@@ -424,7 +429,7 @@ footer p{margin-top:8px;color:var(--muted)}
     <div class="case rv">
       <div class="txt">
         <h3>데스크·의료진·고객 사이,<br>응대 과정을 절반으로</h3>
-        <div class="meta">리트머스성형외과 · 외국인 고객 영어 통역·상담 · 2026 하반기 – 현재</div>
+        <div class="meta">리트머스성형외과 · 외국인 고객 통역·상담 <span class="nw">2026.09 – 2026.11</span></div>
         <p>해외 고객 문의 하나에 데스크, 통역, 의료진, 마케팅팀이 차례로 얽혀 답이 늦었습니다. 상황별 영문 안내문이 나오는 ChatGPT 프롬프트와 매뉴얼을 만들어 팀이 함께 쓰도록 했고, 보내는 답변은 실시간으로 검수했습니다.</p>
         <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>광고주, 디자이너, 매체 담당자 사이에서 요청과 피드백이 빠르게 오가도록 돕겠습니다.</p></div>
       </div>
@@ -456,8 +461,8 @@ footer p{margin-top:8px;color:var(--muted)}
     <div class="case rev rv">
       <div class="txt">
         <h3>5개 대학 연합 행사,<br>목표의 2배 후원 유치</h3>
-        <div class="meta">지리학과 학생회 총무 · 제1회 Geo Cup 운영위원회 (2022)</div>
-        <p>회장단이 기업을 찾아가는 동안 저는 대학생 행사 접점·ESG 관심도를 기준으로 약 20개 기업을 추려 맞춤 제안서를 썼습니다. 운영위원회 구성을 제안해 5개 대학의 소통 창구도 정리했습니다. 축제 부스는 원가와 옆 부스 가격을 비교해 원재료비의 약 2배 매출을 냈습니다.</p>
+        <div class="meta">지리학과 학생회 총무 · 제1회 Geo Cup 운영위원회 <span class="nw">2022</span></div>
+        <p>회장단이 기업을 찾아가는 동안 저는 대학생 행사와의 접점과 ESG 관심도를 기준으로 약 20개 기업을 추려 맞춤 제안서를 썼습니다. 운영위원회 구성을 제안해 5개 대학의 소통 창구도 정리했습니다. 축제 부스는 원가와 옆 부스 가격을 비교해 원재료비의 약 2배 매출을 냈습니다.</p>
       </div>
       <div class="case-vis">
         <div class="panel">
@@ -491,8 +496,8 @@ footer p{margin-top:8px;color:var(--muted)}
     <p class="c-one rv">기회를 기다리기보다 먼저 만들었습니다. 교환학생 비용은 아르바이트와 인턴 급여로, 연수는 장학금으로 마련했습니다.</p>
     <div class="ch-stats rv">
       <div><b data-count="3">0</b><span>개국 교환·연수</span></div>
-      <div><b data-count="4130" data-comma="1">0</b><span>m 안나푸르나 BC</span></div>
-      <div><b data-count="5">0</b><span>과목 영어 수강 (MRU)</span></div>
+      <div><b data-count="4130" data-comma="1">0</b><span>m 안나푸르나</span></div>
+      <div><b data-count="5">0</b><span>과목 영어 수강</span></div>
     </div>
     <div class="jdchips rv"><b>JD</b><span class="chip">관습 탈피 · 주도적 문제 해결</span><span class="chip">마켓 크리에이터 · 새 시장 발굴</span></div>
     <p class="scroll-hint rv">↓ 스크롤하면 지구본을 따라 이동하고, 사진을 누르면 크게 볼 수 있습니다</p>
@@ -516,7 +521,7 @@ footer p{margin-top:8px;color:var(--muted)}
     <div class="case rv">
       <div class="txt">
         <h3>기획·촬영·편집까지 혼자 해 본 크리에이터</h3>
-        <div class="meta">YouTube 'BINGARIN' 여행 VLOG · Premiere Pro / VLLO · 스마트관광신문 여담기자단</div>
+        <div class="meta">YouTube 'BINGARIN' 여행 VLOG <span class="nw">· 스마트관광신문 기자단</span></div>
         <p>보는 사람이 끝까지 머무는 영상은 무엇이 다른지 궁금해 채널을 운영했습니다. 기자단에서는 로컬 크리에이터로 국내 여러 지역을 소개하는 기사를 썼습니다.</p>
         <div class="pm"><b>퍼포먼스 마케팅에서는</b><p>텍스트·이미지·영상 소재를 직접 기획하고, 어떤 소재가 구매로 이어지는지 숫자로 확인하겠습니다.</p></div>
         <p style="margin-top:16px"><a class="btn" href="https://youtube.com/@BINGARIN" target="_blank" rel="noopener">YouTube 채널 보기 →</a></p>
@@ -548,7 +553,7 @@ footer p{margin-top:8px;color:var(--muted)}
     <div class="rv">
       <div class="label">TIMELINE</div>
       <h2 class="title">2021년부터 지금까지,<br>한 화면으로 보는 타임라인</h2>
-      <p class="desc">학업·해외, 일, 대외활동, 수상·자격을 한 시간 축에 정리했습니다.</p>
+      <p class="desc">학업, 일, 대외활동, 수상을 한 시간 축에 정리했습니다.</p>
     </div>
     <div class="gantt rv"><svg id="gantt" viewBox="0 0 1100 420"></svg></div>
     <div class="g-note">연 단위로만 기억하는 활동은 해당 연도 전체 구간으로 표시했습니다.</div>
@@ -563,23 +568,23 @@ footer p{margin-top:8px;color:var(--muted)}
       <div class="sk rv"><h4>EDUCATION</h4><ul>
         <li><span>경희대학교 지리학과</span><span>2027.02 졸업예정</span></li>
         <li><span>경희대학교 경영학과</span><span>복수전공</span></li>
-        <li><span>Mount Royal University</span><span>교환 · 2025</span></li>
-        <li><span>Adam Mickiewicz University</span><span>교환 · 약 6개월</span></li>
-        <li><span>University of West Georgia</span><span>GIS 연수 · 2023</span></li>
+        <li><span>Mount Royal Univ.</span><span>교환학생</span></li>
+        <li><span>Adam Mickiewicz Univ.</span><span>교환학생</span></li>
+        <li><span>Univ. of West Georgia</span><span>GIS 연수</span></li>
       </ul></div>
       <div class="sk rv"><h4>LANGUAGE · CERTIFICATE</h4><ul>
         <li><span>OPIc 영어</span><span>IH</span></li>
         <li><span>TOEFL ITP</span><span>577점 · 2024.12</span></li>
         <li><span>SQLD</span><span>SQL 개발자</span></li>
         <li><span>ADsP</span><span>데이터분석 준전문가</span></li>
-        <li><span>영어 의료 통역·상담</span><span>현업 사용 중</span></li>
+        <li><span>영어 의료 통역</span><span>실무 · 2026</span></li>
       </ul></div>
       <div class="sk rv"><h4>TOOLS</h4><ul>
         <li><span>AI</span><span>ChatGPT 프롬프트 설계</span></li>
         <li><span>Data</span><span>Excel · SQL · Power BI</span></li>
-        <li><span>Spatial</span><span>ArcGIS · LiDAR · SketchUp</span></li>
+        <li><span>Spatial</span><span>ArcGIS · SketchUp</span></li>
         <li><span>Creative</span><span>Premiere Pro · VLLO</span></li>
-        <li><span>Channel</span><span>Instagram · TikTok · Reddit · Google</span></li>
+        <li><span>Channel</span><span>Instagram · TikTok · Reddit</span></li>
       </ul></div>
     </div>
   </div>
@@ -588,7 +593,7 @@ footer p{margin-top:8px;color:var(--muted)}
 <!-- ================= CLOSING ================= -->
 <section id="closing">
   <div class="wrap">
-    <div class="rv"><div class="label">WHY ECHO MARKETING</div><div class="big">Don't follow the usual.<br>Find a better answer.</div></div>
+    <div class="rv"><div class="label">WHY ECHO MARKETING</div><div class="big"><span>Don't follow the usual.</span><span>Find a better answer.</span></div></div>
     <div class="body rv">
       <p>퍼포먼스 마케터는 고객의 반응을 데이터로 확인하고, 그 결과로 다음 실행을 바꾸는 사람이라고 생각합니다.</p>
       <p>저는 늘 <strong>"원래 이렇게 해 왔다"</strong>는 방식에 질문하는 쪽을 택했고, 그 답을 숫자로 증명해 왔습니다. 에코마케팅의 마켓 크리에이터로서 익숙한 방식에 질문하고, 더 나은 답을 고객사의 매출로 보여드리겠습니다.</p>
@@ -661,7 +666,7 @@ addEventListener('scroll',onOpen,{passive:true});addEventListener('resize',onOpe
   [1,ym(2021,1),ym(2022,12.9),'카페 매장 근무','#C9D6EC',0],
   [1,ym(2024,8),ym(2025,5.9),'카카오모빌리티 인턴','#0B1B3A',0],
   [1,ym(2026,1),ym(2026,12.9),'CJ CGV','#C9D6EC',1],
-  [1,ym(2026,9),ym(2026,12.9),'리트머스 해외고객','#2F5FB3',2],
+  [1,ym(2026,9),ym(2026,11.9),'리트머스 해외고객','#2F5FB3',2],
   [2,ym(2022,1),ym(2022,12.9),'학생회 총무 · Geo Cup','#2F5FB3',0],
   [2,ym(2023,3),ym(2023,6.9),'전통시장 조사','#4C7DD6',1],
   [2,ym(2024,1),ym(2024,12.9),'Culcom 스터디 리더','#9FB4D6',0],
